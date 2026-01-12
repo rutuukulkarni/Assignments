@@ -1,0 +1,17 @@
+Item Code,Material,Quantity,Estimated Rate,Supplier 1 (Rate),Supplier 2 (Rate),Supplier 3 (Rate),Supplier 4 (Rate),Supplier 5 (Rate)
+EQUAL-001,All Suppliers Same Rate,100,50.00,50.00,50.00,50.00,50.00,50.00
+MISSING-002,Some Suppliers Missing,200,75.00,72.00,,74.50,,73.25
+EXTREME-003,Huge Price Variance,50,100.00,50.00,200.00,100.00,150.00,75.00
+ONESUPP-004,Only One Supplier,150,30.00,28.50,,,,
+ALLLOW-005,All Below Estimate,300,100.00,90.00,85.00,92.00,88.00,87.00
+ALLHIGH-006,All Above Estimate,250,50.00,55.00,60.00,58.00,65.00,62.00
+EXACT-007,One Exact Match,400,45.00,45.00,48.00,42.00,50.00,43.00
+DECIMAL-008,Many Decimal Places,175,33.33,32.4567,34.8912,33.7654,35.1234,32.0987
+LARGE-009,Very Large Numbers,10,9999.00,9500.00,10500.00,9800.00,10200.00,9400.00
+SMALL-010,Very Small Numbers,10000,0.05,0.048,0.052,0.051,0.054,0.047
+SPARSE-011,Mostly Empty Suppliers,500,25.00,24.50,,,,
+FULLDATA-012,Complete Data Set,750,60.00,58.00,62.00,59.50,63.00,57.50
+TWOSUPP-013,Only Two Suppliers,300,40.00,38.00,42.00,,,
+EXTREME2-014,Very Close Prices,200,100.00,99.95,100.00,99.98,100.02,99.97
+OUTLIER-015,One Extreme Outlier,350,80.00,78.00,82.00,79.50,250.00,77.50
+
